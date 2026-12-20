@@ -12,7 +12,7 @@
 
 ---
 
-## 🙋 About Me
+## 🙋‍♀️ About Me
 
 I'm a dedicated Software Engineer with a strong focus on Laravel development. Most of my work is Laravel and PHP on the backend with React and Vue on the front end, and 3+ years of it has gone into systems where the same data has to look different to different people: three-role faculty dashboards, an exam platform with an admin side and a student side, and a logistics platform serving 80K+ users.
 
