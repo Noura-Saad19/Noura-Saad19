@@ -1,76 +1,136 @@
-# 👋 Hi, I'm Noura Saad
+<h1 align="center">
+  👋 Hi, I'm Noura Saad
+</h1>
 
-<div align="center">
-  
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=FF6B6B&center=true&vCenter=true&width=600&lines=Software+Engineer;Laravel+Developer;Building+Scalable+Web+Apps;Passionate+About+Clean+Code;Always+Learning+New+Things!)
+<h3 align="center">
+  Laravel Full Stack Developer | PHP · MySQL · PostgreSQL | REST APIs & Multi-Role Dashboards
+</h3>
 
-</div>
-
----
-
-## 🚀 About Me
-
-I'm a **dedicated Software Engineer** with a strong focus on **Laravel development**.  
-I specialize in building **scalable**, **high-performance web applications** using clean, maintainable code.  
-
-I’m passionate about **solving real-world problems** through elegant, technical solutions — always exploring new technologies, patterns, and best practices.
-
-- 💡 Focused on **Backend Development** & **Full-Stack Laravel Projects**
-- 🤝 Experienced in **collaborative agile teams** and **version control workflows**
-- 🚀 Constantly improving through **continuous learning**
+<p align="center">
+  I build the backend and the interface on top of it: dashboards, exam platforms and APIs that hold up once the data is real.
+</p>
 
 ---
 
-## 💻 Tech Stack
+## 🙋 About Me
 
-### 🧠 Languages
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+I'm a dedicated Software Engineer with a strong focus on Laravel development. Most of my work is Laravel and PHP on the backend with React and Vue on the front end, and 3+ years of it has gone into systems where the same data has to look different to different people: three-role faculty dashboards, an exam platform with an admin side and a student side, and a logistics platform serving 80K+ users.
 
-### ⚙️ Frameworks & Libraries
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+* Ship Laravel APIs with the test suite wired into CI, so a regression is caught before a release
+* Build multi-role systems where each role gets its own path, not a hidden button
+* Work the database layer: schema, relations and query performance on MySQL and PostgreSQL
+* Handle the operational parts: queues and background jobs, uploads to S3, bilingual interfaces with RTL
 
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+---
 
-### 🧰 Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![PHPStorm](https://img.shields.io/badge/PHPStorm-000000?style=for-the-badge&logo=phpstorm&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-21D789?style=for-the-badge&logo=pycharm&logoColor=white)
+## ⚙️ Core Expertise
 
+* **Backend:** Laravel, PHP, REST APIs, queues and background jobs
+* **Databases:** MySQL, PostgreSQL, Redis
+* **Frontend:** React.js, Vue.js, JavaScript, Bootstrap, Blade
+* **Real time:** Socket.IO
+* **Quality:** PHPUnit, GitHub Actions, Postman
+* **Storage:** Amazon S3
 
-## 📊 GitHub Stats
+---
 
+## 💼 Experience
+
+**IVERA · Turbo** | Full Stack Engineer
+
+An enterprise logistics platform with 80K+ users and millions of shipments. Among other things I worked on the S3 upload path, which went from about 60 seconds per upload to about 3.
+
+**NajahNow** | Full Stack Engineer
+
+A mental health platform: sessions that patients book and attend over an integrated Zoom call, plus a psychological assessment engine.
+
+---
+
+## 🧱 Systems I've Built
+
+### Logistics & Supply Chain
+
+* Shipment lifecycle, manifests and warehouse inventory in one platform
+* The Missions module: parcel pickup, cash collection and returned parcels
+* Transaction Requests, with an approval workflow behind them
+
+### Booking & Sessions
+
+* Referral and reservation flows on an Arabic-language mental health platform
+* Zoom sessions integrated into the booking, so patients attend without leaving the site
+
+### Education & Assessment
+
+* Exam engine with a pass mark per exam and a result page per attempt
+* Enrollment requests that the academy approves or declines
+* Three role-scoped dashboards over one API
+
+### Admin & Multi-Role Dashboards
+
+* Role-scoped access enforced server-side, not hidden in the interface
+* Per-role reporting visibility, so each role sees its own numbers
+* Admin tooling that onboards a branch or a partner without a code change
+
+### Reporting & Analytics
+
+* Cross-tab reporting across any two dimensions, with the averages weighted correctly
+* Early-warning views that name the reason behind each flagged student
+* Ten operational reports in the logistics platform
+
+---
+
+## 🚀 Featured Work
+
+### 🎓 [FPAUS: Faculty Performance Analysis Unit](https://project-demo.alwaysdata.net/fpaus)
+
+**React · Laravel API · MySQL**
+
+* Three role-scoped dashboards over one Laravel API: the quality office works on accreditation reports, the dean sees the college-wide picture, a doctor sees only their own courses and results
+* 91,099 mark records imported and analysed
+* 121 PHPUnit tests on the API and 27 frontend tests, both running on GitHub Actions
+
+### 📝 [Skills Hub: Online Skill Assessment](https://project-demo.alwaysdata.net/skills-hub)
+
+**Laravel · Blade · Bootstrap · MySQL**
+
+* Admin and student flows in one app: categories, exams, questions, and a pass mark per exam
+* Students sit the exam and land on a result page with their score and whether they passed
+* Bilingual Arabic/English, with the layout flipping to RTL
+
+### 📚 [Learning Academy: Course Platform](https://project-demo.alwaysdata.net/learning-academy)
+
+**Laravel · MySQL**
+
+* Courses, trainers and categories in one Laravel app, with each course page carrying its trainer and its fee
+* A student sends a request from the course page; the academy approves or declines it and the answer is emailed either way
+* An approval enrolls the student on that course, so there is no second step after the email
+
+---
+
+## 🛠 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,redis,react,vue,js,bootstrap,git,github,githubactions,postman&perline=7" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=phpunit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
+</p>
+
+---
+
+## 📊 Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Noura-Saad19&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=Noura-Saad19&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Noura-Saad19&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
 </div>
 
-
----
-
-## 🔥 Streak Stats
-
 <div align="center">
-
   <img src="https://streak-stats.demolab.com?user=Noura-Saad19&theme=dracula" alt="GitHub Streak" />
-
 </div>
-
----
-
-## 📈 Profile Views
 
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Noura-Saad19" />
@@ -78,63 +138,37 @@ I’m passionate about **solving real-world problems** through elegant, technica
 
 ---
 
-## 🌟 What I Do
+## 🧠 Engineering Mindset
 
-```php
-<?php
+- **I choose the cost I can explain.** Caching a report makes the dashboard fast and the numbers a minute old, so I pick the trade-off the person reading it can live with, and I write down why while it is still fresh.
+- **Performance is measured before it is claimed.** The upload path at Turbo went from about a minute to about three seconds because I timed where the file actually spent its time, not because I added a queue and hoped.
+- **Security lives where the data is.** If a doctor may only see their own courses, that rule belongs in the query and the policy; hiding the button is not a boundary, because a request can be edited.
+- **Maintenance is a design constraint, not a cleanup phase.** RTL was a layout decision made with the Arabic text on screen, tests run in CI instead of in a good mood, and three small pull requests beat one large one.
 
-class NouraSaad extends SoftwareEngineer
-{
-    public function getCurrentFocus(): array
-    {
-        return [
-            'role' => 'Laravel Developer',
-            'specialties' => [
-                'Backend Development',
-                'API Design',
-                'Database Optimization',
-                'Clean Architecture',
-            ],
-            'currentlyLearning' => [
-                'Advanced Laravel Patterns',
-                'Modern Frontend Frameworks',
-            ]
-        ];
-    }
+---
 
-    public function getWorkingStyle(): string
-    {
-        return 'Clean Code + Collaboration + Continuous Learning';
-    }
-}
-
-```
-
-
-## 📫 Let's Connect!
+## 🤝 Connect With Me
 
 <div align="center">
-  <a href="mailto:noura.saad191@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail">
-    <img 
-      src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" 
-      height="35" 
-      alt="Gmail logo" 
+  <a href="mailto:noura.saad1901@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail">
+    <img
+      src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge"
+      height="35"
+      alt="Gmail logo"
     />
   </a>
 
   <a href="https://www.linkedin.com/in/nourasaad19" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-    <img 
-      src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" 
-      height="35" 
-      alt="LinkedIn logo" 
+    <img
+      src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge"
+      height="35"
+      alt="LinkedIn logo"
     />
   </a>
-
 </div>
-
 
 ---
 
-<div align="center">
-  <strong>⭐ Don't forget to star repositories you find interesting!</strong>
-</div>
+<p align="center">
+  ⭐ Don't forget to star repositories you find interesting!
+</p>
