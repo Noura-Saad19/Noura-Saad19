@@ -89,14 +89,6 @@ A mental health platform: sessions that patients book and attend over an integra
 * 91,099 mark records imported and analysed
 * 121 PHPUnit tests on the API and 27 frontend tests, both running on GitHub Actions
 
-### 📝 [Skills Hub: Online Skill Assessment](https://project-demo.alwaysdata.net/skills-hub)
-
-**Laravel · Blade · Bootstrap · MySQL**
-
-* Admin and student flows in one app: categories, exams, questions, and a pass mark per exam
-* Students sit the exam and land on a result page with their score and whether they passed
-* Bilingual Arabic/English, with the layout flipping to RTL
-
 ### 📚 [Learning Academy: Course Platform](https://project-demo.alwaysdata.net/learning-academy)
 
 **Laravel · MySQL**
@@ -104,6 +96,14 @@ A mental health platform: sessions that patients book and attend over an integra
 * Courses, trainers and categories in one Laravel app, with each course page carrying its trainer and its fee
 * A student sends a request from the course page; the academy approves or declines it and the answer is emailed either way
 * An approval enrolls the student on that course, so there is no second step after the email
+
+### 📝 [Skills Hub: Online Skill Assessment](https://project-demo.alwaysdata.net/skills-hub)
+
+**Laravel · Blade · Bootstrap · MySQL**
+
+* Admin and student flows in one app: categories, exams, questions, and a pass mark per exam
+* Students sit the exam and land on a result page with their score and whether they passed
+* Bilingual Arabic/English, with the layout flipping to RTL
 
 ---
 
